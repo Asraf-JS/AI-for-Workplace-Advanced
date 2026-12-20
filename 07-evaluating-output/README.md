@@ -81,15 +81,15 @@ For each case, 01 to 10:
    ![A new chat with the Quotation Checker: the policy and vendor list sent, and the reply Ready. Send the RFQ and the quotation.](./images/07-01-start-new-chat-quotation.png)
 
    *Each case starts in a new chat. The Checker waits for the quotation.*
-2. Upload `open-rfqs.pdf` and the case's quotation, and send:
+2. Use **+ > Upload images and files** to upload `open-rfqs.pdf` and the case's quotation, and send (uploaded copies may have a renamed suffix):
 
    ```
    Check this quotation against the matching RFQ in open-rfqs.pdf. The RFQ number is in the quotation's "Your reference".
    ```
 
-   ![The Checker's report for case 01, with the table headings highlighted and the results blurred](./images/07-02-upload-open-rfqs-pdf.png)
+     ![Excerpt of the Checker's report for case 01, with the Compliance results heading highlighted](./images/07-02-upload-open-rfqs-pdf.png)
 
-   *Case 01's report. Score the verdict and the clause, not how tidy it looks.*
+     *An excerpt from case 01's report. Score the verdict and the clause, not how tidy it looks.*
 
 3. Fill in the Checker verdict, Pass or Fail, and the clause it gives. The report lists every check, so write the clause of each check it marked **Fail** (for a Pass, leave the clause blank).
 
@@ -132,7 +132,7 @@ Then answer:
 ## 7.4 Improve One Thing and Test Again
 
 1. Pick the one mistake that matters most.
-2. Open your Quotation Checker's instructions and change **one** thing. For example, add a rule:
+2. In Copilot, open **Plugins > Manage all**, select your Quotation Checker and choose **Edit**. In its instructions, change **one** thing. For example, add a rule:
 
    > **Warning:** these example rules give away some of the answers. Score all ten cases (7.3) before you read them.
 
@@ -150,7 +150,7 @@ Then answer:
 
    *One new rule, added at the end of the instructions.*
 
-3. Save the instructions.
+3. Select **Update** to save the instructions.
 
    ![Update highlighted, and the message Your agent was updated successfully](./images/07-04-save-instructions.png)
 
