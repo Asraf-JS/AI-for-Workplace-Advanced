@@ -49,7 +49,7 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
    ![A new chat in the Microsoft 365 Copilot app, with New chat highlighted](./images/02-01-start-new-chat-ai.png)
 
    *Start from an empty chat so nothing from earlier work gets in.*
-2. Upload `rfq-2026-118.pdf`.
+2. Select **+** > **Upload images and files**, then upload `rfq-2026-118.pdf`. If a copy with this name already exists, the uploaded file may have a numbered suffix.
 
    ![rfq-2026-118.pdf attached in the Copilot message box](./images/02-02-upload-rfq-2026-118.png)
 
@@ -63,9 +63,9 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
    Expectations: a Markdown table with three columns: Requirement, Exact wording from the RFQ, How to check it in a quotation. Include the requirements for what a quotation must contain, not only the product.
    ```
 
-   ![Copilot's requirements table, with its three columns highlighted: Requirement, Exact wording from the RFQ, How to check it in a quotation](./images/02-03-send-prompt.png)
+   ![Excerpt from Copilot's requirements table, with the three column headings highlighted](./images/02-03-send-prompt.png)
 
-   *Step 1's table. Check every quote in the middle column against the RFQ.*
+   *An excerpt from Step 1's table. Check every quote in the middle column against the RFQ.*
 
 4. Check the table against the RFQ. Every row should come from the document, word for word in the second column.
 
@@ -81,9 +81,9 @@ In the same chat, send:
 Using only the requirements table above, make a blank comparison table in Markdown for three supplier quotations. One row per requirement. Columns: Requirement, Supplier A, Supplier B, Supplier C, Meets the RFQ? Leave the supplier cells empty. Add rows at the bottom for Grand total (RM), Valid until and Payment terms.
 ```
 
-![The blank comparison table in a Markdown box, with the Markdown label and the copy button highlighted](./images/02-04-step-2-turn-into.png)
+![Excerpt of the comparison table with the Copy table button highlighted](./images/02-04-step-2-turn-into.png)
 
-*Copilot puts the table in a **Markdown** box. Use its copy button to paste it into Word or Excel.*
+*Copilot may render the table directly. Hover over it and select Copy table; if it appears in a code box instead, use that box's copy button.*
 
 Some tools split a combined requirement into several rows, for example "Breathable mesh, with adjustable lumbar support" into two. That's fine, as long as every row still comes from your Step 1 table.
 
@@ -99,9 +99,9 @@ In the same chat, send:
 Now give me the same requirements as JSON, so another system can read them. Use a list of objects, each with these fields: "id" (R1, R2 and so on), "requirement", "rfq_wording" and "how_to_check". Return only the JSON, with no explanation before or after it.
 ```
 
-![The requirements as JSON in a code box, with the JSON label and the copy button highlighted](./images/02-05-step-3-turn-into.png)
+![An excerpt of the requirements in a JSON code block, with the copy button highlighted](./images/02-05-step-3-turn-into.png)
 
-*Step 3's JSON: one object per requirement, with the four fields you asked for.*
+*An excerpt of Step 3's JSON. If it is not in a code block, ask Copilot to format the same JSON in a JSON code block without changing its content.*
 
 Check that each object matches a row of your Step 1 table. In Module 10, your n8n workflow will ask the AI for a JSON answer in the same way.
 
@@ -122,9 +122,9 @@ Check that each object matches a row of your Step 1 table. In Module 10, your n8
    Read the attached RFQ, list all the requirements, make a blank comparison table for three suppliers, and give me the requirements as JSON.
    ```
 
-   ![The one-prompt answer: a requirements table with only two columns, highlighted](./images/02-07-send-everything-once.png)
+   ![Excerpt from the one-prompt answer's requirements table with its three column headings highlighted](./images/02-07-send-everything-once.png)
 
-   *The one big prompt. Compare its columns and rows with your chain.*
+   *An excerpt from the one big prompt's answer. Compare its columns and rows with your chain.*
 
 3. Compare the result with your three-step chain. Which one missed a requirement, or mixed the formats up? Which would you trust to build on?
 
