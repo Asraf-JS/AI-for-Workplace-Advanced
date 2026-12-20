@@ -152,7 +152,7 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
    *Start with the Arithmetic row, and check one line yourself.*
 4. Repeat steps 1 to 3 for `quotation-kerusi-nadira.pdf` and `quotation-ergoluma.pdf`, each in a **new chat** with the assistant.
 
-   ![The Ergoluma check in its own new chat, highlighted in the chat list, with the findings blurred](./images/03-08-repeat-steps-1-3.png)
+   ![The Ergoluma quotation and RFQ attached above the prompt and a report excerpt](./images/03-08-repeat-steps-1-3.png)
 
    *Each quotation gets its own chat with the Checker.*
 5. Note each verdict and the clause behind it.
@@ -174,9 +174,9 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
    Build a side-by-side comparison of the three quotations, one column per supplier. Rows: quotation number, date, valid until, unit price, delivery charge, subtotal, tax, grand total, warranty, payment terms and delivery lead time. Show every figure exactly as printed in the quotation, even if it's wrong.
    ```
 
-   ![The side-by-side comparison with one column per supplier, the figures blurred](./images/03-10-send.png)
+   ![The comparison prompt and a cropped excerpt of the side-by-side table](./images/03-10-send.png)
 
-   *One column per supplier, figures as printed. Blurred here: compare with the box below.*
+   *One column per supplier, figures as printed. Scroll the table horizontally in Copilot to see all columns, and compare with the box below.*
 
 <details markdown="1">
 <summary>What should you see?</summary>
@@ -211,15 +211,15 @@ Duduk Selesa's total must show **RM46,548.00**, the printed figure. If your Chec
    Check each of the three quotations, then tell me which one is closest to being ready to order. I'll make the choice. Give the correct total including tax, the verdict and the clause for each supplier, what must happen before we can issue a purchase order, and who must approve it under Clause 3.1.
    ```
 
-   ![The Checker's Recommendation Summary heading, with the recommendation and the table blurred](./images/03-11-same-chat-send.png)
+   ![The recommendation prompt and an excerpt of the Checker's Executive summary](./images/03-11-same-chat-send.png)
 
    *The recommendation. Don't accept it until you've done step 2.*
 
 2. Before you accept the recommendation, check two things yourself: the arithmetic you found in 3.3, and the warranty and payment terms against the RFQ and the policy.
 
-   ![The What must happen before PO can be issued column highlighted, with the recommendation blurred](./images/03-12-before-accept-recommendation-check.png)
+   ![The Checker's what must happen before issuing a purchase order section and approval list](./images/03-12-before-accept-recommendation-check.png)
 
-   *Check this column against your own checks from 3.3.*
+   *Check these next steps against your own checks from 3.3.*
 
 <details markdown="1">
 <summary>Show the answers</summary>
