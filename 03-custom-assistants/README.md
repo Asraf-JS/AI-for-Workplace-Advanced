@@ -135,19 +135,19 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
    ![The policy and vendor list sent to the Quotation Checker, which replies Ready. Send the RFQ and the quotation.](./images/03-05-start-new-chat-quotation.png)
 
    *With the policy and vendor list in, the Checker waits for the quotation.*
-2. Upload `rfq-2026-118.pdf` and `quotation-duduk-selesa.pdf`, then send:
+2. Upload `rfq-2026-118.pdf` and `quotation-duduk-selesa.pdf` (in Copilot, use **+ > Upload images and files**), then send:
 
    ```
    Check this quotation against RFQ-2026-118.
    ```
 
-   ![The Checker's report table for the Duduk Selesa quotation, with its findings blurred](./images/03-06-upload-rfq-2026-118.png)
+   ![The RFQ and Duduk Selesa quotation attached above the prompt and report heading](./images/03-06-upload-rfq-2026-118.png)
 
-   *The report: one row per check. The findings are blurred so you can compare with your own.*
+   *The prompt and report heading; the findings are cropped from this view.*
 
 3. Read the report. For the arithmetic row, check one line yourself with a calculator.
 
-   ![The Arithmetic row of the Duduk Selesa report highlighted, with the findings blurred](./images/03-07-read-report-arithmetic-row.png)
+   ![The full Copilot view of the Duduk Selesa report, with the Arithmetic row highlighted](./images/03-07-read-report-arithmetic-row.png)
 
    *Start with the Arithmetic row, and check one line yourself.*
 4. Repeat steps 1 to 3 for `quotation-kerusi-nadira.pdf` and `quotation-ergoluma.pdf`, each in a **new chat** with the assistant.
