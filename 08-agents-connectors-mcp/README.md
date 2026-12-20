@@ -62,9 +62,9 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
    Turn this into a Markdown table with one row per step and these columns: Step, Who does it today, System, Data used.
    ```
 
-   ![Copilot's table of the seven process steps, with the headings Step, Who does it today, System and Data used highlighted](./images/08-02-send.png)
+   ![Excerpt of Copilot's process table, with its first four headings highlighted](./images/08-02-send.png)
 
-   *Step 8.1's table: one row per step of today's process.*
+   *An excerpt of Step 8.1's table. Check all seven steps in your own result.*
 
 3. Check the table against the seven steps. Fix anything the AI added or changed.
 
@@ -78,7 +78,7 @@ In the same chat, send:
 Add four columns to the table: Could an agent do this? (Yes, Partly or No), Read or write?, What could go wrong if the agent got it wrong?, Must a person approve first? (Yes or No). For any step that sends something outside the company, or commits money, the answer to the last column must be Yes.
 ```
 
-![The four added columns, scrolled into view, with Must a person approve first? and a Yes for the supplier email highlighted](./images/08-03-mark-read-write-approval.png)
+![Excerpt of the added columns, with Read or write and Must a person approve first highlighted](./images/08-03-mark-read-write-approval.png)
 
 *The table scrolls sideways. Check the approval column row by row.*
 
@@ -88,20 +88,20 @@ Now go through the table yourself and change anything you disagree with. This is
 
 ## 8.3 Name the Connectors
 
-1. Open your AI tool's connector list (see the [product card](../14-product-cards/)) and look at what it can connect to today. In Copilot, select **Agents**, open your **Quotation Checker**, select **Edit**, and scroll to **Knowledge**.
+1. Open your AI tool's connector list (see the [product card](../14-product-cards/)) and look at what it can connect to today. In Copilot, select **Plugins** > **Manage all**, open the ellipsis for your **Quotation Checker**, select **Edit**, and scroll to **Knowledge** and **Work content**. Expand **Copilot connectors** to see what is available.
 
-   ![The Knowledge section of a Copilot agent, with Add knowledge and the Enter a link box highlighted](./images/08-04-open-ai-tool-s.png)
+   ![Copilot agent Knowledge and Work content, with Add knowledge and Copilot connectors highlighted](./images/08-04-open-ai-tool-s.png)
 
-   *On Copilot Basic, an agent's knowledge is a web link. There are no connectors to work systems.*
+   *In this example, no Copilot connectors are available. Availability and work-content options vary by account; check your own list.*
 2. In the same chat, send:
 
    ```
    Add a last column, Connector needed. For each step, name the kind of connector the agent would need (for example "mailbox: read", "shared drive: write", "procurement system: read via MCP server"). Then list, under the table, every connector the agent would need, and whether it needs read access, write access or both.
    ```
 
-   ![The added Connector needed column highlighted, listing Mailbox read, Shared drive write and Procurement system read via MCP server](./images/08-05-same-chat-send.png)
+   ![Excerpt of the generated table with the Connector needed column highlighted](./images/08-05-same-chat-send.png)
 
-   *Each step's connector, with read or write.*
+   *The model's suggested connectors and access are examples, not proof of availability. Check all rows and your actual connector list.*
 
 3. Compare the list with what your tool actually offers. Which connectors exist? Which would IT have to build, for example as an MCP server for the procurement system? (That means IT sets up a small service that lets an approved AI tool look up the procurement system, under rules IT controls. You only need to say which systems the agent would need.)
 
