@@ -82,10 +82,10 @@ The wording may be the same or different: the model selects likely words each ti
 
    ![A new Copilot chat with Quick response chosen in the model menu at the top](./images/01-04-start-new-chat-choose.png)
 
-   *In Copilot, **Quick response** is the fast option in the model menu.*
+   *In Copilot, open the model menu, then choose **Auto** > **Quick response**.*
 2. Upload `rfq-2026-118.pdf` and `quotation-duduk-selesa.pdf`.
 
-   ![The plus menu open with Upload images and files highlighted, and the two PDFs attached in the message box](./images/01-05-upload-rfq-2026-118.png)
+   ![The two PDFs attached as cards in the Copilot message box](./images/01-05-upload-rfq-2026-118.png)
 
    *Upload both PDFs with **+** > **Upload images and files**. They show as cards in the message box.*
 3. Send this prompt:
@@ -108,7 +108,7 @@ The wording may be the same or different: the model selects likely words each ti
 
    ![A new Copilot chat with Think deeper chosen in the model menu](./images/01-07-start-new-chat-switch.png)
 
-   *In Copilot, **Think deeper** is the reasoning option.*
+   *In Copilot, open the model menu, then choose **Auto** > **Think deeper**.*
 2. Upload the same two files.
 
    ![The same two PDFs attached in the message box of the Think deeper chat](./images/01-08-upload-same-two-files.png)
@@ -120,9 +120,9 @@ The wording may be the same or different: the model selects likely words each ti
    Now check the arithmetic. Recalculate every line amount as quantity x unit price, then the subtotal, the tax and the grand total. Show your working in a table and compare each figure with the one printed in the quotation.
    ```
 
-   ![The reasoning model's Arithmetic Check heading, with the table and conclusion below it blurred](./images/01-09-send-same-prompt-1.png)
+   ![The reasoning model's arithmetic verification heading and introduction, with the results cropped out](./images/01-09-send-same-prompt-1.png)
 
-   *The reasoning model's arithmetic check. The table is blurred so you can compare it with your own result first.*
+   *The reasoning model's arithmetic check. The results are cropped out so you can work out the answer first.*
 
 4. Compare what the reasoning model found with your notes from 1.2.
 
