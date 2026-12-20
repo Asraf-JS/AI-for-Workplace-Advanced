@@ -67,12 +67,12 @@ New words are explained in the [glossary](../14-product-cards/glossary.md).
 
 3. Start another new chat and send exactly the same prompt.
 
-   ![The same prompt in a second chat, with a differently worded subject line highlighted](./images/01-03-start-another-new-chat.png)
+   ![The same prompt in a second chat, with the subject line highlighted](./images/01-03-start-another-new-chat.png)
 
-   *Same prompt, new chat, different wording.*
+   *Same prompt, new chat. The wording may match or vary.*
 4. Compare the two subject lines.
 
-The wording is almost certainly different. Neither is wrong: the model picked different likely words. Keep that in mind when you need an exact figure.
+The wording may be the same or different: the model selects likely words each time. Keep that in mind when you need an exact figure.
 
 ---
 
